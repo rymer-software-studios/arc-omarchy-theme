@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1247" viewBox="0 0 1920 1247" stroke-linejoin="round">
+<defs>
+<radialGradient id="field" r="68%"><stop stop-color="#171717"/><stop offset=".55" stop-color="#111111"/><stop offset="1" stop-color="#0d0d0d"/></radialGradient>
+<pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="1.2" fill="#5c5c5c"/></pattern>
+</defs>
+<rect y="0" width="1920" height="1247" fill="url(#field)"/>
+<rect width="1920" height="1247" fill="url(#dots)" opacity=".55"/>
+<g transform="translate(0 80)">
+<rect x="110" y="60" width="1700" height="960" fill="none" stroke="#5c5c5c" opacity=".35"/>
+<path d="M134 60H110v24" stroke="#457df3" fill="none"/>
+<path d="M1786 60H1810v24" stroke="#a1a1a1" fill="none"/>
+<path d="M134 1020H110v-24" stroke="#a1a1a1" fill="none"/>
+<path d="M1786 1020H1810v-24" stroke="#457df3" fill="none"/>
+<text x="134" y="93" fill="#a1a1a1" text-anchor="start" font-family="monospace" font-size="11" letter-spacing="2">ARC DIGITAL</text>
+<text x="1786" y="93" fill="#457df3" text-anchor="end" font-family="monospace" font-size="11" letter-spacing="2">FIG. 01</text>
+<text x="134" y="994" fill="#a1a1a1" text-anchor="start" font-family="monospace" font-size="11" letter-spacing="2">PROCESSOR / EXPLODED VIEW</text>
+<text x="1786" y="994" fill="#5c5c5c" text-anchor="end" font-family="monospace" font-size="11" letter-spacing="2">NTS + 3024 X 1964</text>
+<g transform="translate(960 540)">
+<g transform="rotate(0)">
+<path d="M0 -472v-16 M-5 -480h10" stroke="#5c5c5c" fill="none" />
+</g>
+<g transform="rotate(90)">
+<path d="M0 -472v-16 M-5 -480h10" stroke="#5c5c5c" fill="none" />
+</g>
+<g transform="rotate(180)">
+<path d="M0 -472v-16 M-5 -480h10" stroke="#5c5c5c" fill="none" />
+</g>
+<g transform="rotate(270)">
+<path d="M0 -472v-16 M-5 -480h10" stroke="#5c5c5c" fill="none" />
+</g>
+<path d="M-148 -148V158" stroke="#5c5c5c" fill="none" stroke-dasharray="4 7"/>
+<path d="M148 -148V158" stroke="#5c5c5c" fill="none" stroke-dasharray="4 7"/>
+<path d="M0 -148V158" stroke="#5c5c5c" fill="none" stroke-dasharray="4 7"/>
+<path d="M-130 117.0v23" stroke="#a1a1a1" fill="none" />
+<path d="M-117 123.5v23" stroke="#a1a1a1" fill="none" />
+<path d="M-104 130.0v23" stroke="#a1a1a1" fill="none" />
+<path d="M-91 136.5v23" stroke="#a1a1a1" fill="none" />
+<path d="M-78 143.0v23" stroke="#a1a1a1" fill="none" />
+<path d="M-65 149.5v23" stroke="#a1a1a1" fill="none" />
+<path d="M-52 156.0v23" stroke="#a1a1a1" fill="none" />
+<path d="M-39 162.5v23" stroke="#a1a1a1" fill="none" />
+<path d="M-26 169.0v23" stroke="#a1a1a1" fill="none" />
+<path d="M-13 175.5v23" stroke="#a1a1a1" fill="none" />
+<path d="M0 182.0v23" stroke="#a1a1a1" fill="none" />
+<path d="M13 175.5v23" stroke="#a1a1a1" fill="none" />
+<path d="M26 169.0v23" stroke="#a1a1a1" fill="none" />
+<path d="M39 162.5v23" stroke="#a1a1a1" fill="none" />
+<path d="M52 156.0v23" stroke="#a1a1a1" fill="none" />
+<path d="M65 149.5v23" stroke="#a1a1a1" fill="none" />
+<path d="M78 143.0v23" stroke="#a1a1a1" fill="none" />
+<path d="M91 136.5v23" stroke="#a1a1a1" fill="none" />
+<path d="M104 130.0v23" stroke="#a1a1a1" fill="none" />
+<path d="M117 123.5v23" stroke="#a1a1a1" fill="none" />
+<path d="M130 117.0v23" stroke="#a1a1a1" fill="none" />
+<g transform="translate(0 88)">
+<path d="M-168 0v10l168 84.0 168 -84.0v-10" stroke="#c8c8c4" fill="#111111" />
+<path d="M0 84.0v10" stroke="#c8c8c4" fill="none" />
+<path d="M-168 0L0 -84.0 168 0 0 84.0Z" stroke="#c8c8c4" fill="#171717" />
+</g>
+<g transform="translate(0 88) matrix(1 .5 -1 .5 0 0)">
+<g transform="rotate(0)">
+<path d="M-54 -76v8l18 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-54" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M-45 -76v8l15 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-45" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M-36 -76v8l12 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-36" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M-27 -76v8l9 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-27" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M-18 -76v8l6 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-18" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M-9 -76v8l3 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-9" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M0 -76v8l0 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="0" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M9 -76v8l-3 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="9" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M18 -76v8l-6 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="18" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M27 -76v8l-9 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="27" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M36 -76v8l-12 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="36" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M45 -76v8l-15 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="45" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M54 -76v8l-18 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="54" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+</g>
+<g transform="rotate(90)">
+<path d="M-54 -76v8l18 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-54" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M-45 -76v8l15 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-45" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M-36 -76v8l12 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-36" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M-27 -76v8l9 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-27" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M-18 -76v8l6 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-18" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M-9 -76v8l3 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-9" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M0 -76v8l0 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="0" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M9 -76v8l-3 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="9" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M18 -76v8l-6 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="18" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M27 -76v8l-9 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="27" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M36 -76v8l-12 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="36" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M45 -76v8l-15 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="45" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M54 -76v8l-18 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="54" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+</g>
+<g transform="rotate(180)">
+<path d="M-54 -76v8l18 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-54" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M-45 -76v8l15 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-45" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M-36 -76v8l12 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-36" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M-27 -76v8l9 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-27" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M-18 -76v8l6 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-18" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M-9 -76v8l3 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-9" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M0 -76v8l0 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="0" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M9 -76v8l-3 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="9" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M18 -76v8l-6 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="18" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M27 -76v8l-9 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="27" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M36 -76v8l-12 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="36" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M45 -76v8l-15 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="45" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M54 -76v8l-18 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="54" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+</g>
+<g transform="rotate(270)">
+<path d="M-54 -76v8l18 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-54" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M-45 -76v8l15 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-45" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M-36 -76v8l12 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-36" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M-27 -76v8l9 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-27" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M-18 -76v8l6 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-18" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M-9 -76v8l3 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="-9" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M0 -76v8l0 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="0" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M9 -76v8l-3 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="9" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M18 -76v8l-6 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="18" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M27 -76v8l-9 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="27" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M36 -76v8l-12 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="36" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M45 -76v8l-15 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="45" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+<path d="M54 -76v8l-18 13v9" stroke="#5c5c5c" fill="none" />
+<circle cx="54" cy="-76" r="1.6" stroke="#457df3" fill="none" />
+</g>
+<path d="M-39 -39H39V39H-39Z" stroke="#457df3" fill="#111111" />
+</g>
+<g transform="translate(0 -25)">
+<path d="M-72 0v9l72 36.0 72 -36.0v-9" stroke="#457df3" fill="#111111" />
+<path d="M0 36.0v9" stroke="#457df3" fill="none" />
+<path d="M-72 0L0 -36.0 72 0 0 36.0Z" stroke="#457df3" fill="#171717" />
+</g>
+<g transform="translate(0 -25) matrix(1 .5 -1 .5 0 0)">
+<path d="M-28 -28h26v11h-26Z" stroke="#457df3" fill="#457df3" fill-opacity=".22"/>
+<path d="M-28 -13h26v11h-26Z" stroke="#457df3" fill="#457df3" fill-opacity=".22"/>
+<path d="M-28 2h26v11h-26Z" stroke="#457df3" fill="#457df3" fill-opacity=".22"/>
+<path d="M-28 17h26v11h-26Z" stroke="#457df3" fill="#457df3" fill-opacity=".22"/>
+<path d="M2 -28h26v11h-26Z" stroke="#457df3" fill="#457df3" fill-opacity=".22"/>
+<path d="M2 -13h26v11h-26Z" stroke="#457df3" fill="#457df3" fill-opacity=".22"/>
+<path d="M2 2h26v11h-26Z" stroke="#457df3" fill="#457df3" fill-opacity=".22"/>
+<path d="M2 17h26v11h-26Z" stroke="#457df3" fill="#457df3" fill-opacity=".22"/>
+</g>
+<g transform="translate(0 -150)">
+<path d="M-148 0v14l148 74.0 148 -74.0v-14" stroke="#c8c8c4" fill="#111111" />
+<path d="M0 74.0v14" stroke="#c8c8c4" fill="none" />
+<path d="M-148 0L0 -74.0 148 0 0 74.0Z" stroke="#c8c8c4" fill="#171717" />
+</g>
+<g transform="translate(0 -160)">
+<path d="M-119 0v10l119 59.5 119 -59.5v-10" stroke="#a1a1a1" fill="#111111" />
+<path d="M0 59.5v10" stroke="#a1a1a1" fill="none" />
+<path d="M-119 0L0 -59.5 119 0 0 59.5Z" stroke="#a1a1a1" fill="#171717" />
+</g>
+<path d="M-97 -160l97 -48.5 97 48.5 -97 48.5Z" stroke="#5c5c5c" fill="none" />
+<path d="M120 -150l32 -16H256" stroke="#5c5c5c" fill="none" />
+<circle cx="120" cy="-150" r="2" stroke="#457df3" fill="#457df3" />
+<text x="268" y="-162" fill="#a1a1a1" text-anchor="start" font-family="monospace" font-size="11" letter-spacing="2">01  LID</text>
+<path d="M72 -25l32 -16H256" stroke="#5c5c5c" fill="none" />
+<circle cx="72" cy="-25" r="2" stroke="#457df3" fill="#457df3" />
+<text x="268" y="-37" fill="#a1a1a1" text-anchor="start" font-family="monospace" font-size="11" letter-spacing="2">02  DIE</text>
+<path d="M168 88l32 -16H256" stroke="#5c5c5c" fill="none" />
+<circle cx="168" cy="88" r="2" stroke="#457df3" fill="#457df3" />
+<text x="268" y="76" fill="#a1a1a1" text-anchor="start" font-family="monospace" font-size="11" letter-spacing="2">03  PCB</text>
+</g>
+
+</g>
+</svg>
