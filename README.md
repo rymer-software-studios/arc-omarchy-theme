@@ -16,7 +16,7 @@ as **Arc Omarchy** in the theme list; switch back to it later with `omarchy them
 
 ## Backgrounds
 
-Four backgrounds ship with the theme. Cycle through them with `omarchy theme bg next`.
+Eight backgrounds ship with the theme. Cycle through them with `omarchy theme bg next`.
 
 | File | Description |
 | --- | --- |
@@ -24,6 +24,12 @@ Four backgrounds ship with the theme. Cycle through them with `omarchy theme bg 
 | `2-omarchy.png` | Static "OMARCHY" frame |
 | `3-arc-digital-typed.mp4` | "ARC DIGITAL" typed out the same way |
 | `4-arc-digital.png` | Static "ARC DIGITAL" frame |
+| `5-neon-3.png` | Drafting-style top-down M.2 NVMe SSD schematic |
+| `6-astra-1.png` | Drafting-style exploded processor view |
+| `7-astra-3.png` | Drafting-style orbit projection |
+| `8-astra-flow.png` | Drafting-style flow diagram of an agentic engineering setup |
+
+Backgrounds 5-8 are 3024x1964 (the display's native size) with all labels inside a 16:9 safe area. Their SVG sources are in `backgrounds/src/`.
 
 Delete the files you don't want from `backgrounds/` (or from
 `~/.config/omarchy/themes/arc-omarchy/backgrounds/` after installing).
