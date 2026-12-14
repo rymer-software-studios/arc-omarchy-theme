@@ -11,10 +11,10 @@
 <path d="M1786 60H1810v24" stroke="#a1a1a1" fill="none"/>
 <path d="M134 1020H110v-24" stroke="#a1a1a1" fill="none"/>
 <path d="M1786 1020H1810v-24" stroke="#457df3" fill="none"/>
-<text x="134" y="93" fill="#a1a1a1" text-anchor="start" font-family="monospace" font-size="11" letter-spacing="2">ARC DIGITAL</text>
-<text x="1786" y="93" fill="#457df3" text-anchor="end" font-family="monospace" font-size="11" letter-spacing="2">FIG. 03</text>
-<text x="134" y="994" fill="#a1a1a1" text-anchor="start" font-family="monospace" font-size="11" letter-spacing="2">ORBIT / PROJECTION</text>
-<text x="1786" y="994" fill="#5c5c5c" text-anchor="end" font-family="monospace" font-size="11" letter-spacing="2">NTS + 3024 X 1964</text>
+<text x="134" y="93" fill="#a1a1a1" text-anchor="start" font-family="'IBM Plex Mono', 'JetBrainsMono Nerd Font', monospace" font-size="11" letter-spacing="2">ARC DIGITAL</text>
+<text x="1786" y="93" fill="#457df3" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrainsMono Nerd Font', monospace" font-size="11" letter-spacing="2">FIG. 03</text>
+<text x="134" y="994" fill="#a1a1a1" text-anchor="start" font-family="'IBM Plex Mono', 'JetBrainsMono Nerd Font', monospace" font-size="11" letter-spacing="2">ORBIT / PROJECTION</text>
+<text x="1786" y="994" fill="#5c5c5c" text-anchor="end" font-family="'IBM Plex Mono', 'JetBrainsMono Nerd Font', monospace" font-size="11" letter-spacing="2">NTS + 3024 X 1964</text>
 <g transform="translate(960 540)">
 <g transform="rotate(0)">
 <path d="M0 -472v-16 M-5 -480h10" stroke="#5c5c5c" fill="none" />
