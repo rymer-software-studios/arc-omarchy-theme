@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1247" viewBox="0 0 1920 1247" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" width="5160" height="2160" viewBox="0 0 5160 2160" stroke-linejoin="round">
 
   <defs>
     <!-- Subtle radial vignette strictly using colors.toml neutrals -->
-    <radialGradient id="bg-vignette" cx="50%" cy="48%" r="68%" fx="50%" fy="48%">
+    <radialGradient id="bg-vignette" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="0.68" fx="0" fy="0" gradientTransform="translate(960 518.56) scale(1920 1247)">
       <stop offset="0%" stop-color="#171717" stop-opacity="0.95"/>
       <stop offset="30%" stop-color="#111111" stop-opacity="1"/>
       <stop offset="72%" stop-color="#0d0d0d" stop-opacity="1"/>
@@ -10,7 +10,7 @@
     </radialGradient>
 
     <!-- Very soft central atmospheric lift -->
-    <radialGradient id="center-glow" cx="50%" cy="45.56%" r="42%">
+    <radialGradient id="center-glow" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="0.42" gradientTransform="translate(960 488.1332) scale(1920 1247)">
       <stop offset="0%" stop-color="#7aa2ff" stop-opacity="0.042"/>
       <stop offset="45%" stop-color="#457df3" stop-opacity="0.016"/>
       <stop offset="100%" stop-color="#0d0d0d" stop-opacity="0"/>
@@ -29,7 +29,7 @@
       <stop offset="100%" stop-color="#090909" stop-opacity="0"/>
     </radialGradient>
     <mask id="ray-fade-mask">
-      <rect x="0" y="-80" width="1920" height="1247" fill="url(#ray-fade-grad)"/>
+      <rect x="-529.4722" y="-80" width="2978.9444" height="1247" fill="url(#ray-fade-grad)"/>
     </mask>
 
     <!-- 40px Arc drafting dot grid matching 2-omarchy.png (dots centered at 20 + 40k) -->
@@ -38,13 +38,13 @@
     </pattern>
 
     <!-- Subtle radial mask for dot grid so corners stay quiet while keeping grid unmistakable -->
-    <radialGradient id="grid-fade-grad" cx="50%" cy="50%" r="68%">
+    <radialGradient id="grid-fade-grad" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="0.68" gradientTransform="translate(960 543.5) scale(1920 1247)">
       <stop offset="0%" stop-color="#fafaf9" stop-opacity="0.95"/>
       <stop offset="65%" stop-color="#f0f0ee" stop-opacity="0.80"/>
       <stop offset="100%" stop-color="#a1a1a1" stop-opacity="0.45"/>
     </radialGradient>
     <mask id="grid-fade-mask">
-      <rect x="0" y="-80" width="1920" height="1247" fill="url(#grid-fade-grad)"/>
+      <rect x="-529.4722" y="-80" width="2978.9444" height="1247" fill="url(#grid-fade-grad)"/>
     </mask>
 
     <!-- Subtle diagonal hatch pattern for orthographic cross-sections -->
@@ -52,10 +52,11 @@
       <line x1="0" y1="0" x2="0" y2="7" stroke="#5c5c5c" stroke-width="0.85" stroke-opacity="0.50"/>
     </pattern>
   </defs>
+<g transform="translate(917.1291 0) scale(1.7322)">
 <g transform="translate(0 80)">
 
-  <rect y="-80" width="1920" height="1247" fill="url(#bg-vignette)"/>
-  <rect y="-80" width="1920" height="1247" fill="url(#center-glow)"/>
+  <rect x="-529.4722" y="-80" width="2978.9444" height="1247" fill="url(#bg-vignette)"/>
+  <rect x="-529.4722" y="-80" width="2978.9444" height="1247" fill="url(#center-glow)"/>
   <g id="ambient-rays" mask="url(#ray-fade-mask)">
     <g filter="url(#ray-blur)">
       <polygon points="960,492 1286.62,-610.64 1455.09,-545.97" fill="#f0f0ee" fill-opacity="0.02"/>
@@ -90,7 +91,7 @@
     <line x1="960" y1="492" x2="1902.02" y2="-167.61" stroke="#c8c8c4" stroke-width="0.55" stroke-opacity="0.02"/>
     <line x1="960" y1="492" x2="2070.81" y2="194.36" stroke="#c8c8c4" stroke-width="0.55" stroke-opacity="0.02"/>
   </g>
-  <rect y="-80" width="1920" height="1247" fill="url(#dot-grid)" mask="url(#grid-fade-mask)"/>
+  <rect x="-529.4722" y="-80" width="2978.9444" height="1247" fill="url(#dot-grid)" mask="url(#grid-fade-mask)"/>
   <g id="pcb-datum">
     <line x1="432" y1="492" x2="1488" y2="492" stroke="#5c5c5c" stroke-width="0.7" stroke-opacity="0.30" stroke-dasharray="10 5 2 5"/>
     <line x1="960" y1="309" x2="960" y2="675" stroke="#5c5c5c" stroke-width="0.7" stroke-opacity="0.25" stroke-dasharray="10 5 2 5"/>
@@ -351,5 +352,7 @@
     <text x="1788" y="982" font-family="'IBM Plex Mono', 'JetBrainsMono Nerd Font', monospace" font-size="10" font-weight="400" letter-spacing="2.4" text-anchor="end" fill="#a1a1a1" fill-opacity="0.72">TOP-DOWN PCB SCHEMATIC</text>
     <text x="1788" y="999" font-family="'IBM Plex Mono', 'JetBrainsMono Nerd Font', monospace" font-size="9.5" font-weight="400" letter-spacing="2.2" text-anchor="end" fill="#5c5c5c" fill-opacity="0.85">DRAFTING SERIES</text>
   </g>
+</g>
+
 </g>
 </svg>
