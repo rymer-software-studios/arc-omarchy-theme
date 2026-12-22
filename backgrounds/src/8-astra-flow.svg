@@ -1,10 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1247" viewBox="0 0 1920 1247" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" width="5160" height="2160" viewBox="0 0 5160 2160" stroke-linejoin="round">
 <defs>
-<radialGradient id="field" r="68%"><stop stop-color="#171717"/><stop offset=".55" stop-color="#111111"/><stop offset="1" stop-color="#0d0d0d"/></radialGradient>
+<radialGradient id="field" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="0.68" gradientTransform="translate(960 623.5) scale(1920 1247)"><stop stop-color="#171717"/><stop offset=".55" stop-color="#111111"/><stop offset="1" stop-color="#0d0d0d"/></radialGradient>
 <pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="1.2" fill="#5c5c5c"/></pattern>
 </defs>
-<rect y="0" width="1920" height="1247" fill="url(#field)"/>
-<rect width="1920" height="1247" fill="url(#dots)" opacity=".55"/>
+<g transform="translate(917.1291 0) scale(1.7322)">
+<rect x="-529.4722" y="0" width="2978.9444" height="1247" fill="url(#field)"/>
+<rect x="-529.4722" y="0" width="2978.9444" height="1247" fill="url(#dots)" opacity=".55"/>
+
 <g transform="translate(0 80)">
 <rect x="111" y="61" width="1698" height="959" fill="none" stroke="#5c5c5c" opacity=".35"/>
 <path d="M135 61H111v24" stroke="#457df3" fill="none"/>
@@ -138,5 +140,7 @@
     <path transform="translate(0 -15)" d="M0 -13L12 -6V7L0 14-12 7V-6Z M-12 -6L0 1 12-6 M0 1V14" fill="none" stroke="#a1a1a1"/>
     <text y="23">PRODUCTION</text>
   </g>
+</g>
+
 </g>
 </svg>

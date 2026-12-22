@@ -29,7 +29,7 @@ Eight backgrounds ship with the theme. Cycle through them with `omarchy theme bg
 | `7-astra-3.png` | Drafting-style orbit projection |
 | `8-astra-flow.png` | Drafting-style flow diagram of an agentic engineering setup |
 
-Backgrounds 5-8 are 3024x1964 (the display's native size) with all labels inside a 16:9 safe area. Their SVG sources are in `backgrounds/src/`.
+Backgrounds 5-8 are 5160x2160 (21.5:9), with the dot grid and background running full-bleed across the canvas. All schematics, labels and framing sit inside a centered 3024x1964 safe zone, so nothing is clipped on 3440x1440 ultra-wide, 16:9 or MacBook (3024x1964) displays. Their SVG sources are in `backgrounds/src/`.
 
 Delete the files you don't want from `backgrounds/` (or from
 `~/.config/omarchy/themes/arc-omarchy/backgrounds/` after installing).
